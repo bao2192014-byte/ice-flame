@@ -1,0 +1,69 @@
+modLoader="javafml"
+loaderVersion="[49,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="bloxfruits_systems"
+version="1.0.0"
+displayName="Blox Fruit Systems"
+description="Fan-made fruit powers."
+[[dependencies.bloxfruits_systems]]
+modId="forge"
+mandatory=true
+versionRange="[49,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.bloxfruits_systems]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.4,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[mods]]
+modId="bloxfruits_ice_core"
+version="1.0.0"
+displayName="Ice Fruit"
+description="Fan-made fruit powers."
+[[dependencies.bloxfruits_ice_core]]
+modId="forge"
+mandatory=true
+versionRange="[49,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.bloxfruits_ice_core]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.4,1.21)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.bloxfruits_ice_core]]
+modId="bloxfruits_systems"
+mandatory=true
+versionRange="[1.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[mods]]
+modId="flame_fruit_mod"
+version="1.0.0"
+displayName="Flame Fruit"
+description="Fan-made fruit powers."
+[[dependencies.flame_fruit_mod]]
+modId="forge"
+mandatory=true
+versionRange="[49,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.flame_fruit_mod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.4,1.21)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.flame_fruit_mod]]
+modId="bloxfruits_systems"
+mandatory=true
+versionRange="[1.0,)"
+ordering="AFTER"
+side="BOTH"

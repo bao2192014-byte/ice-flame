@@ -1,0 +1,12 @@
+{
+ "type": "bloxfruits_systems:add_fruit",
+ "conditions": [],
+ "item": "bloxfruits_ice_core:ice_fruit",
+ "tables": [
+  "minecraft:chests/igloo_chest",
+  "minecraft:chests/shipwreck_treasure",
+  "minecraft:chests/buried_treasure",
+  "minecraft:chests/end_city_treasure"
+ ],
+ "chance": 0.1
+}
